@@ -44,10 +44,41 @@ func NewS3Storage(cfg S3Config) (*S3Storage, error) {
 		return nil, fmt.Errorf("failed to create AWS session: %w", err)
 	}
 
-	return &S3Storage{
+	storage := &S3Storage{
 		client: s3.New(sess),
 		bucket: cfg.Bucket,
-	}, nil
+	}
+
+	// Create bucket if it doesn't exist
+	if err := storage.ensureBucket(); err != nil {
+		return nil, fmt.Errorf("failed to ensure bucket exists: %w", err)
+	}
+
+	return storage, nil
+}
+
+// ensureBucket creates the bucket if it doesn't exist
+func (s *S3Storage) ensureBucket() error {
+	// Check if bucket exists
+	_, err := s.client.HeadBucket(&s3.HeadBucketInput{
+		Bucket: aws.String(s.bucket),
+	})
+
+	if err == nil {
+		// Bucket exists
+		return nil
+	}
+
+	// Bucket doesn't exist, create it
+	_, err = s.client.CreateBucket(&s3.CreateBucketInput{
+		Bucket: aws.String(s.bucket),
+	})
+
+	if err != nil {
+		return fmt.Errorf("failed to create bucket %s: %w", s.bucket, err)
+	}
+
+	return nil
 }
 
 // Upload uploads data to S3
