@@ -3,6 +3,7 @@ package config
 import (
 	"fmt"
 	"os"
+	"strings"
 
 	"gopkg.in/yaml.v3"
 )
@@ -15,9 +16,13 @@ type Config struct {
 
 // GlobalConfig holds global settings
 type GlobalConfig struct {
-	MinAgeDays  int    `yaml:"min_age_days"`
-	Registry    string `yaml:"registry"`
-	Concurrency int    `yaml:"concurrency"`
+	MinAgeDays          int      `yaml:"min_age_days"`
+	Registry            string   `yaml:"registry"`
+	Concurrency         int      `yaml:"concurrency"`
+	StableOnly          bool     `yaml:"stable_only"`             // Exclude alpha, beta, rc, canary, experimental
+	ExcludePatterns     []string `yaml:"exclude_patterns"`        // Version patterns to exclude
+	MaxVersionsPerPkg   int      `yaml:"max_versions_per_package"` // Limit number of versions per package (0 = unlimited)
+	OnlyLatest          bool     `yaml:"only_latest"`             // Only sync the latest version
 }
 
 // PackageConfig represents a package to sync
@@ -106,4 +111,33 @@ func (c *Config) GetCategories() []string {
 		result = append(result, cat)
 	}
 	return result
+}
+
+// ShouldSyncVersion checks if a version should be synced based on filters
+func (c *Config) ShouldSyncVersion(version string) bool {
+	versionLower := strings.ToLower(version)
+
+	// Check stable_only filter
+	if c.Global.StableOnly {
+		unstablePatterns := []string{
+			"alpha", "beta", "rc", "canary", "experimental",
+			"dev", "next", "pre", "preview", "snapshot",
+			"nightly", "insider", "insiders",
+		}
+		for _, pattern := range unstablePatterns {
+			if strings.Contains(versionLower, pattern) {
+				return false
+			}
+		}
+	}
+
+	// Check exclude_patterns
+	for _, pattern := range c.Global.ExcludePatterns {
+		patternLower := strings.ToLower(pattern)
+		if strings.Contains(versionLower, patternLower) {
+			return false
+		}
+	}
+
+	return true
 }

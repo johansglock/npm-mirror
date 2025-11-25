@@ -4,7 +4,9 @@ import (
 	"flag"
 	"fmt"
 	"log"
+	"sort"
 	"sync"
+	"time"
 
 	"github.com/johansglock/npm-mirror/internal/config"
 	"github.com/johansglock/npm-mirror/internal/database"
@@ -144,14 +146,78 @@ func handleSyncConfig(cmd *flag.FlagSet, configFile, category string, syncDeps b
 				continue
 			}
 
-			for version := range metadata.Versions {
+			// Special case: only_latest
+			if cfg.Global.OnlyLatest {
+				// Get latest from dist-tags
+				latestVersion := metadata.DistTags["latest"]
+				if latestVersion != "" && cfg.ShouldSyncVersion(latestVersion) {
+					totalVersions++
+					workChan <- workItem{
+						packageName: pkg.Name,
+						version:     latestVersion,
+						minAgeDays:  minAgeDays,
+					}
+					log.Printf("Queuing latest version: %s@%s", pkg.Name, latestVersion)
+				}
+				continue
+			}
+
+			// Build list of versions with their publish times
+			type versionInfo struct {
+				version     string
+				publishedAt time.Time
+			}
+			var versions []versionInfo
+
+			for version, timeStr := range metadata.Time {
+				// Skip special entries
+				if version == "created" || version == "modified" {
+					continue
+				}
+
+				// Apply version filters
+				if !cfg.ShouldSyncVersion(version) {
+					mu.Lock()
+					skipCount++
+					mu.Unlock()
+					continue
+				}
+
+				// Parse publish time
+				publishedAt, err := time.Parse(time.RFC3339, timeStr)
+				if err != nil {
+					log.Printf("Warning: failed to parse time for %s@%s: %v", pkg.Name, version, err)
+					publishedAt = time.Now() // Fallback
+				}
+
+				versions = append(versions, versionInfo{
+					version:     version,
+					publishedAt: publishedAt,
+				})
+			}
+
+			// Sort by publish time (most recent first)
+			sort.Slice(versions, func(i, j int) bool {
+				return versions[i].publishedAt.After(versions[j].publishedAt)
+			})
+
+			// Apply max_versions_per_package limit
+			if cfg.Global.MaxVersionsPerPkg > 0 && len(versions) > cfg.Global.MaxVersionsPerPkg {
+				log.Printf("Limiting %s from %d to %d versions", pkg.Name, len(versions), cfg.Global.MaxVersionsPerPkg)
+				versions = versions[:cfg.Global.MaxVersionsPerPkg]
+			}
+
+			// Queue versions
+			for _, v := range versions {
 				totalVersions++
 				workChan <- workItem{
 					packageName: pkg.Name,
-					version:     version,
+					version:     v.version,
 					minAgeDays:  minAgeDays,
 				}
 			}
+
+			log.Printf("Queued %d versions for %s", len(versions), pkg.Name)
 		} else {
 			// Sync specific versions
 			for _, version := range versions {

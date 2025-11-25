@@ -1,0 +1,54 @@
+# MINIMAL CONFIGURATION - Latest Version Only
+# Fastest sync - only the latest stable version of each package
+# Estimated: ~1,000 versions total, ~30 minutes sync time
+
+global:
+  min_age_days: 30
+  registry: https://registry.npmjs.org
+  concurrency: 10
+  stable_only: true
+  only_latest: true  # Sync ONLY the latest version
+
+packages:
+  - name: lodash
+    versions: all
+    category: top1000
+
+  - name: chalk
+    versions: all
+    category: top1000
+
+  - name: request
+    versions: all
+    category: top1000
+
+  - name: commander
+    versions: all
+    category: top1000
+
+  - name: react
+    versions: all
+    category: top1000
+
+  - name: express
+    versions: all
+    category: top1000
+
+  - name: debug
+    versions: all
+    category: top1000
+
+  - name: async
+    versions: all
+    category: top1000
+
+  - name: fs-extra
+    versions: all
+    category: top1000
+
+  - name: moment
+    versions: all
+    category: top1000
+
+# Add more packages as needed...
+# For full 1000 packages, use the generated top1000-packages.yaml

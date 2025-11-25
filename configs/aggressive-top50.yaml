@@ -1,0 +1,54 @@
+# AGGRESSIVE CONFIGURATION - Top 50 Recent Versions
+# More comprehensive - 50 most recent stable versions per package
+# Estimated: ~25,000-50,000 versions total, ~10-20 hours sync time
+
+global:
+  min_age_days: 30
+  registry: https://registry.npmjs.org
+  concurrency: 10
+  stable_only: true
+  max_versions_per_package: 50  # Keep 50 most recent versions
+
+packages:
+  - name: lodash
+    versions: all
+    category: top1000
+
+  - name: chalk
+    versions: all
+    category: top1000
+
+  - name: request
+    versions: all
+    category: top1000
+
+  - name: commander
+    versions: all
+    category: top1000
+
+  - name: react
+    versions: all
+    category: top1000
+
+  - name: express
+    versions: all
+    category: top1000
+
+  - name: debug
+    versions: all
+    category: top1000
+
+  - name: async
+    versions: all
+    category: top1000
+
+  - name: fs-extra
+    versions: all
+    category: top1000
+
+  - name: moment
+    versions: all
+    category: top1000
+
+# Add more packages as needed...
+# For full 1000 packages, use ../top1000-packages.yaml

@@ -1,12 +1,21 @@
 # NPM Mirror - Top 1000 Most Depended-Upon Packages
 # Source: https://gist.github.com/anvaka/8e8fa57c7ee1350e3491
 # Date: Daily updated list
-# Configuration: Sync all versions 30+ days old, with dependency scanning
+# Configuration: Sync recent stable versions 30+ days old, with dependency scanning
 
 global:
   min_age_days: 30
   registry: https://registry.npmjs.org
   concurrency: 5
+
+  # Version filtering
+  stable_only: true               # Exclude alpha, beta, rc, canary, experimental, etc.
+  max_versions_per_package: 10    # Limit to 10 most recent versions per package
+  # only_latest: false            # Set true to sync ONLY the latest version
+
+  # exclude_patterns:             # Additional patterns to exclude (optional)
+  #   - "legacy"
+  #   - "deprecated"
 
 packages:
   - name: lodash
@@ -185,11 +194,11 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/node
+  - name: "@types/node"
     versions: all
     category: top1000
 
-  - name: @angular/core
+  - name: "@angular/core"
     versions: all
     category: top1000
 
@@ -205,7 +214,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/common
+  - name: "@angular/common"
     versions: all
     category: top1000
 
@@ -245,11 +254,11 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/platform-browser
+  - name: "@angular/platform-browser"
     versions: all
     category: top1000
 
-  - name: @babel/runtime
+  - name: "@babel/runtime"
     versions: all
     category: top1000
 
@@ -261,7 +270,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/compiler
+  - name: "@angular/compiler"
     versions: all
     category: top1000
 
@@ -281,7 +290,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/forms
+  - name: "@angular/forms"
     versions: all
     category: top1000
 
@@ -289,7 +298,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/platform-browser-dynamic
+  - name: "@angular/platform-browser-dynamic"
     versions: all
     category: top1000
 
@@ -329,7 +338,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/router
+  - name: "@angular/router"
     versions: all
     category: top1000
 
@@ -341,11 +350,11 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/core
+  - name: "@babel/core"
     versions: all
     category: top1000
 
-  - name: @angular/http
+  - name: "@angular/http"
     versions: all
     category: top1000
 
@@ -433,7 +442,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/animations
+  - name: "@angular/animations"
     versions: all
     category: top1000
 
@@ -477,7 +486,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @alifd/next
+  - name: "@alifd/next"
     versions: all
     category: top1000
 
@@ -581,7 +590,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/preset-env
+  - name: "@babel/preset-env"
     versions: all
     category: top1000
 
@@ -693,7 +702,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/react
+  - name: "@types/react"
     versions: all
     category: top1000
 
@@ -781,7 +790,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/lodash
+  - name: "@types/lodash"
     versions: all
     category: top1000
 
@@ -845,7 +854,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/polyfill
+  - name: "@babel/polyfill"
     versions: all
     category: top1000
 
@@ -949,7 +958,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/plugin-proposal-class-properties
+  - name: "@babel/plugin-proposal-class-properties"
     versions: all
     category: top1000
 
@@ -993,7 +1002,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/preset-react
+  - name: "@babel/preset-react"
     versions: all
     category: top1000
 
@@ -1161,7 +1170,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @polymer/polymer
+  - name: "@polymer/polymer"
     versions: all
     category: top1000
 
@@ -1301,7 +1310,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/express
+  - name: "@types/express"
     versions: all
     category: top1000
 
@@ -1309,7 +1318,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/react-dom
+  - name: "@types/react-dom"
     versions: all
     category: top1000
 
@@ -1329,7 +1338,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/plugin-transform-runtime
+  - name: "@babel/plugin-transform-runtime"
     versions: all
     category: top1000
 
@@ -1349,11 +1358,11 @@ packages:
     versions: all
     category: top1000
 
-  - name: @material-ui/core
+  - name: "@material-ui/core"
     versions: all
     category: top1000
 
-  - name: @babel/plugin-syntax-dynamic-import
+  - name: "@babel/plugin-syntax-dynamic-import"
     versions: all
     category: top1000
 
@@ -1385,7 +1394,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @svgr/webpack
+  - name: "@svgr/webpack"
     versions: all
     category: top1000
 
@@ -1521,7 +1530,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @oclif/command
+  - name: "@oclif/command"
     versions: all
     category: top1000
 
@@ -1533,7 +1542,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @oclif/config
+  - name: "@oclif/config"
     versions: all
     category: top1000
 
@@ -1661,7 +1670,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/plugin-proposal-object-rest-spread
+  - name: "@babel/plugin-proposal-object-rest-spread"
     versions: all
     category: top1000
 
@@ -1681,7 +1690,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/cdk
+  - name: "@angular/cdk"
     versions: all
     category: top1000
 
@@ -1721,7 +1730,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/material
+  - name: "@angular/material"
     versions: all
     category: top1000
 
@@ -1741,7 +1750,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @typescript-eslint/parser
+  - name: "@typescript-eslint/parser"
     versions: all
     category: top1000
 
@@ -1757,7 +1766,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/cli
+  - name: "@babel/cli"
     versions: all
     category: top1000
 
@@ -1769,7 +1778,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @typescript-eslint/eslint-plugin
+  - name: "@typescript-eslint/eslint-plugin"
     versions: all
     category: top1000
 
@@ -1921,7 +1930,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @oclif/plugin-help
+  - name: "@oclif/plugin-help"
     versions: all
     category: top1000
 
@@ -1941,7 +1950,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/plugin-proposal-decorators
+  - name: "@babel/plugin-proposal-decorators"
     versions: all
     category: top1000
 
@@ -1949,7 +1958,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @material-ui/icons
+  - name: "@material-ui/icons"
     versions: all
     category: top1000
 
@@ -2085,7 +2094,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/jest
+  - name: "@types/jest"
     versions: all
     category: top1000
 
@@ -2185,7 +2194,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/jquery
+  - name: "@types/jquery"
     versions: all
     category: top1000
 
@@ -2309,7 +2318,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @emotion/core
+  - name: "@emotion/core"
     versions: all
     category: top1000
 
@@ -2345,11 +2354,11 @@ packages:
     versions: all
     category: top1000
 
-  - name: @fortawesome/fontawesome-svg-core
+  - name: "@fortawesome/fontawesome-svg-core"
     versions: all
     category: top1000
 
-  - name: @angular/compiler-cli
+  - name: "@angular/compiler-cli"
     versions: all
     category: top1000
 
@@ -2445,7 +2454,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/fs-extra
+  - name: "@types/fs-extra"
     versions: all
     category: top1000
 
@@ -2465,7 +2474,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/register
+  - name: "@babel/register"
     versions: all
     category: top1000
 
@@ -2501,7 +2510,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @fortawesome/free-solid-svg-icons
+  - name: "@fortawesome/free-solid-svg-icons"
     versions: all
     category: top1000
 
@@ -2537,7 +2546,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular-devkit/core
+  - name: "@angular-devkit/core"
     versions: all
     category: top1000
 
@@ -2637,7 +2646,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @octokit/rest
+  - name: "@octokit/rest"
     versions: all
     category: top1000
 
@@ -2657,7 +2666,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/types
+  - name: "@babel/types"
     versions: all
     category: top1000
 
@@ -2693,7 +2702,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/preset-typescript
+  - name: "@babel/preset-typescript"
     versions: all
     category: top1000
 
@@ -2749,7 +2758,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/cordova
+  - name: "@types/cordova"
     versions: all
     category: top1000
 
@@ -2781,7 +2790,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/runtime-corejs2
+  - name: "@babel/runtime-corejs2"
     versions: all
     category: top1000
 
@@ -2789,7 +2798,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/jasmine
+  - name: "@types/jasmine"
     versions: all
     category: top1000
 
@@ -2821,7 +2830,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/parser
+  - name: "@babel/parser"
     versions: all
     category: top1000
 
@@ -2853,7 +2862,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular-devkit/schematics
+  - name: "@angular-devkit/schematics"
     versions: all
     category: top1000
 
@@ -2901,7 +2910,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @angular/platform-server
+  - name: "@angular/platform-server"
     versions: all
     category: top1000
 
@@ -2949,7 +2958,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/request
+  - name: "@types/request"
     versions: all
     category: top1000
 
@@ -3053,7 +3062,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/uuid
+  - name: "@types/uuid"
     versions: all
     category: top1000
 
@@ -3245,7 +3254,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @fortawesome/react-fontawesome
+  - name: "@fortawesome/react-fontawesome"
     versions: all
     category: top1000
 
@@ -3273,7 +3282,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/traverse
+  - name: "@babel/traverse"
     versions: all
     category: top1000
 
@@ -3481,7 +3490,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/bluebird
+  - name: "@types/bluebird"
     versions: all
     category: top1000
 
@@ -3501,7 +3510,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @phosphor/widgets
+  - name: "@phosphor/widgets"
     versions: all
     category: top1000
 
@@ -3557,7 +3566,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @babel/plugin-proposal-export-default-from
+  - name: "@babel/plugin-proposal-export-default-from"
     versions: all
     category: top1000
 
@@ -3637,7 +3646,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @types/mocha
+  - name: "@types/mocha"
     versions: all
     category: top1000
 
@@ -3705,7 +3714,7 @@ packages:
     versions: all
     category: top1000
 
-  - name: @emotion/styled
+  - name: "@emotion/styled"
     versions: all
     category: top1000
 
@@ -3849,11 +3858,11 @@ packages:
     versions: all
     category: top1000
 
-  - name: @jupyterlab/application
+  - name: "@jupyterlab/application"
     versions: all
     category: top1000
 
-  - name: @babel/plugin-proposal-export-namespace-from
+  - name: "@babel/plugin-proposal-export-namespace-from"
     versions: all
     category: top1000
 

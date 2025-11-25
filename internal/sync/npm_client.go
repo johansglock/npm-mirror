@@ -30,6 +30,7 @@ type PackageMetadata struct {
 	Description string                       `json:"description"`
 	Versions    map[string]*VersionMetadata  `json:"versions"`
 	Time        map[string]string            `json:"time"`
+	DistTags    map[string]string            `json:"dist-tags"`
 }
 
 // VersionMetadata represents a specific version's metadata
