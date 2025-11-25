@@ -1,0 +1,4011 @@
+# NPM Mirror - Top 1000 Most Depended-Upon Packages
+# Source: https://gist.github.com/anvaka/8e8fa57c7ee1350e3491
+# Date: Daily updated list
+# Configuration: Sync all versions 30+ days old, with dependency scanning
+
+global:
+  min_age_days: 30
+  registry: https://registry.npmjs.org
+  concurrency: 5
+
+packages:
+  - name: lodash
+    versions: all
+    category: top1000
+
+  - name: chalk
+    versions: all
+    category: top1000
+
+  - name: request
+    versions: all
+    category: top1000
+
+  - name: commander
+    versions: all
+    category: top1000
+
+  - name: react
+    versions: all
+    category: top1000
+
+  - name: express
+    versions: all
+    category: top1000
+
+  - name: debug
+    versions: all
+    category: top1000
+
+  - name: async
+    versions: all
+    category: top1000
+
+  - name: fs-extra
+    versions: all
+    category: top1000
+
+  - name: moment
+    versions: all
+    category: top1000
+
+  - name: prop-types
+    versions: all
+    category: top1000
+
+  - name: react-dom
+    versions: all
+    category: top1000
+
+  - name: bluebird
+    versions: all
+    category: top1000
+
+  - name: underscore
+    versions: all
+    category: top1000
+
+  - name: vue
+    versions: all
+    category: top1000
+
+  - name: axios
+    versions: all
+    category: top1000
+
+  - name: tslib
+    versions: all
+    category: top1000
+
+  - name: mkdirp
+    versions: all
+    category: top1000
+
+  - name: glob
+    versions: all
+    category: top1000
+
+  - name: yargs
+    versions: all
+    category: top1000
+
+  - name: colors
+    versions: all
+    category: top1000
+
+  - name: inquirer
+    versions: all
+    category: top1000
+
+  - name: webpack
+    versions: all
+    category: top1000
+
+  - name: uuid
+    versions: all
+    category: top1000
+
+  - name: classnames
+    versions: all
+    category: top1000
+
+  - name: minimist
+    versions: all
+    category: top1000
+
+  - name: body-parser
+    versions: all
+    category: top1000
+
+  - name: rxjs
+    versions: all
+    category: top1000
+
+  - name: babel-runtime
+    versions: all
+    category: top1000
+
+  - name: jquery
+    versions: all
+    category: top1000
+
+  - name: yeoman-generator
+    versions: all
+    category: top1000
+
+  - name: through2
+    versions: all
+    category: top1000
+
+  - name: babel-core
+    versions: all
+    category: top1000
+
+  - name: core-js
+    versions: all
+    category: top1000
+
+  - name: semver
+    versions: all
+    category: top1000
+
+  - name: babel-loader
+    versions: all
+    category: top1000
+
+  - name: cheerio
+    versions: all
+    category: top1000
+
+  - name: rimraf
+    versions: all
+    category: top1000
+
+  - name: q
+    versions: all
+    category: top1000
+
+  - name: eslint
+    versions: all
+    category: top1000
+
+  - name: css-loader
+    versions: all
+    category: top1000
+
+  - name: shelljs
+    versions: all
+    category: top1000
+
+  - name: dotenv
+    versions: all
+    category: top1000
+
+  - name: typescript
+    versions: all
+    category: top1000
+
+  - name: @types/node
+    versions: all
+    category: top1000
+
+  - name: @angular/core
+    versions: all
+    category: top1000
+
+  - name: js-yaml
+    versions: all
+    category: top1000
+
+  - name: style-loader
+    versions: all
+    category: top1000
+
+  - name: winston
+    versions: all
+    category: top1000
+
+  - name: @angular/common
+    versions: all
+    category: top1000
+
+  - name: redux
+    versions: all
+    category: top1000
+
+  - name: object-assign
+    versions: all
+    category: top1000
+
+  - name: zone.js
+    versions: all
+    category: top1000
+
+  - name: babel-eslint
+    versions: all
+    category: top1000
+
+  - name: gulp
+    versions: all
+    category: top1000
+
+  - name: gulp-util
+    versions: all
+    category: top1000
+
+  - name: file-loader
+    versions: all
+    category: top1000
+
+  - name: ora
+    versions: all
+    category: top1000
+
+  - name: node-fetch
+    versions: all
+    category: top1000
+
+  - name: @angular/platform-browser
+    versions: all
+    category: top1000
+
+  - name: @babel/runtime
+    versions: all
+    category: top1000
+
+  - name: handlebars
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-import
+    versions: all
+    category: top1000
+
+  - name: @angular/compiler
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-react
+    versions: all
+    category: top1000
+
+  - name: aws-sdk
+    versions: all
+    category: top1000
+
+  - name: yosay
+    versions: all
+    category: top1000
+
+  - name: url-loader
+    versions: all
+    category: top1000
+
+  - name: @angular/forms
+    versions: all
+    category: top1000
+
+  - name: webpack-dev-server
+    versions: all
+    category: top1000
+
+  - name: @angular/platform-browser-dynamic
+    versions: all
+    category: top1000
+
+  - name: mocha
+    versions: all
+    category: top1000
+
+  - name: html-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: socket.io
+    versions: all
+    category: top1000
+
+  - name: ws
+    versions: all
+    category: top1000
+
+  - name: babel-preset-es2015
+    versions: all
+    category: top1000
+
+  - name: postcss-loader
+    versions: all
+    category: top1000
+
+  - name: node-sass
+    versions: all
+    category: top1000
+
+  - name: ember-cli-babel
+    versions: all
+    category: top1000
+
+  - name: babel-polyfill
+    versions: all
+    category: top1000
+
+  - name: @angular/router
+    versions: all
+    category: top1000
+
+  - name: ramda
+    versions: all
+    category: top1000
+
+  - name: react-redux
+    versions: all
+    category: top1000
+
+  - name: @babel/core
+    versions: all
+    category: top1000
+
+  - name: @angular/http
+    versions: all
+    category: top1000
+
+  - name: ejs
+    versions: all
+    category: top1000
+
+  - name: coffee-script
+    versions: all
+    category: top1000
+
+  - name: superagent
+    versions: all
+    category: top1000
+
+  - name: request-promise
+    versions: all
+    category: top1000
+
+  - name: autoprefixer
+    versions: all
+    category: top1000
+
+  - name: path
+    versions: all
+    category: top1000
+
+  - name: mongodb
+    versions: all
+    category: top1000
+
+  - name: chai
+    versions: all
+    category: top1000
+
+  - name: mongoose
+    versions: all
+    category: top1000
+
+  - name: xml2js
+    versions: all
+    category: top1000
+
+  - name: bootstrap
+    versions: all
+    category: top1000
+
+  - name: jest
+    versions: all
+    category: top1000
+
+  - name: sass-loader
+    versions: all
+    category: top1000
+
+  - name: redis
+    versions: all
+    category: top1000
+
+  - name: vue-router
+    versions: all
+    category: top1000
+
+  - name: chokidar
+    versions: all
+    category: top1000
+
+  - name: co
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-jsx-a11y
+    versions: all
+    category: top1000
+
+  - name: nan
+    versions: all
+    category: top1000
+
+  - name: optimist
+    versions: all
+    category: top1000
+
+  - name: promise
+    versions: all
+    category: top1000
+
+  - name: @angular/animations
+    versions: all
+    category: top1000
+
+  - name: postcss
+    versions: all
+    category: top1000
+
+  - name: morgan
+    versions: all
+    category: top1000
+
+  - name: less
+    versions: all
+    category: top1000
+
+  - name: immutable
+    versions: all
+    category: top1000
+
+  - name: qs
+    versions: all
+    category: top1000
+
+  - name: loader-utils
+    versions: all
+    category: top1000
+
+  - name: fs
+    versions: all
+    category: top1000
+
+  - name: extract-text-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: marked
+    versions: all
+    category: top1000
+
+  - name: mime
+    versions: all
+    category: top1000
+
+  - name: @alifd/next
+    versions: all
+    category: top1000
+
+  - name: meow
+    versions: all
+    category: top1000
+
+  - name: styled-components
+    versions: all
+    category: top1000
+
+  - name: resolve
+    versions: all
+    category: top1000
+
+  - name: reflect-metadata
+    versions: all
+    category: top1000
+
+  - name: babel-preset-react
+    versions: all
+    category: top1000
+
+  - name: jsonwebtoken
+    versions: all
+    category: top1000
+
+  - name: react-router-dom
+    versions: all
+    category: top1000
+
+  - name: extend
+    versions: all
+    category: top1000
+
+  - name: cookie-parser
+    versions: all
+    category: top1000
+
+  - name: whatwg-fetch
+    versions: all
+    category: top1000
+
+  - name: babel-preset-env
+    versions: all
+    category: top1000
+
+  - name: babel-jest
+    versions: all
+    category: top1000
+
+  - name: mysql
+    versions: all
+    category: top1000
+
+  - name: joi
+    versions: all
+    category: top1000
+
+  - name: minimatch
+    versions: all
+    category: top1000
+
+  - name: eslint-loader
+    versions: all
+    category: top1000
+
+  - name: react-dev-utils
+    versions: all
+    category: top1000
+
+  - name: node-uuid
+    versions: all
+    category: top1000
+
+  - name: es6-promise
+    versions: all
+    category: top1000
+
+  - name: cross-spawn
+    versions: all
+    category: top1000
+
+  - name: case-sensitive-paths-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: uglify-js
+    versions: all
+    category: top1000
+
+  - name: cors
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-flowtype
+    versions: all
+    category: top1000
+
+  - name: react-router
+    versions: all
+    category: top1000
+
+  - name: @babel/preset-env
+    versions: all
+    category: top1000
+
+  - name: deepmerge
+    versions: all
+    category: top1000
+
+  - name: socket.io-client
+    versions: all
+    category: top1000
+
+  - name: npm
+    versions: all
+    category: top1000
+
+  - name: webpack-manifest-plugin
+    versions: all
+    category: top1000
+
+  - name: koa
+    versions: all
+    category: top1000
+
+  - name: isomorphic-fetch
+    versions: all
+    category: top1000
+
+  - name: babel-cli
+    versions: all
+    category: top1000
+
+  - name: del
+    versions: all
+    category: top1000
+
+  - name: postcss-flexbugs-fixes
+    versions: all
+    category: top1000
+
+  - name: compression
+    versions: all
+    category: top1000
+
+  - name: update-notifier
+    versions: all
+    category: top1000
+
+  - name: babel-preset-react-app
+    versions: all
+    category: top1000
+
+  - name: jade
+    versions: all
+    category: top1000
+
+  - name: prompt
+    versions: all
+    category: top1000
+
+  - name: gulp-rename
+    versions: all
+    category: top1000
+
+  - name: angular
+    versions: all
+    category: top1000
+
+  - name: underscore.string
+    versions: all
+    category: top1000
+
+  - name: graphql
+    versions: all
+    category: top1000
+
+  - name: execa
+    versions: all
+    category: top1000
+
+  - name: browserify
+    versions: all
+    category: top1000
+
+  - name: opn
+    versions: all
+    category: top1000
+
+  - name: validator
+    versions: all
+    category: top1000
+
+  - name: eslint-config-react-app
+    versions: all
+    category: top1000
+
+  - name: vuex
+    versions: all
+    category: top1000
+
+  - name: prettier
+    versions: all
+    category: top1000
+
+  - name: invariant
+    versions: all
+    category: top1000
+
+  - name: jsdom
+    versions: all
+    category: top1000
+
+  - name: @types/react
+    versions: all
+    category: top1000
+
+  - name: redux-thunk
+    versions: all
+    category: top1000
+
+  - name: mini-css-extract-plugin
+    versions: all
+    category: top1000
+
+  - name: globby
+    versions: all
+    category: top1000
+
+  - name: pg
+    versions: all
+    category: top1000
+
+  - name: got
+    versions: all
+    category: top1000
+
+  - name: ajv
+    versions: all
+    category: top1000
+
+  - name: xtend
+    versions: all
+    category: top1000
+
+  - name: ember-cli-htmlbars
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-runtime
+    versions: all
+    category: top1000
+
+  - name: nodemailer
+    versions: all
+    category: top1000
+
+  - name: source-map-support
+    versions: all
+    category: top1000
+
+  - name: express-session
+    versions: all
+    category: top1000
+
+  - name: d3
+    versions: all
+    category: top1000
+
+  - name: less-loader
+    versions: all
+    category: top1000
+
+  - name: fsevents
+    versions: all
+    category: top1000
+
+  - name: babel-preset-stage-0
+    versions: all
+    category: top1000
+
+  - name: download-git-repo
+    versions: all
+    category: top1000
+
+  - name: query-string
+    versions: all
+    category: top1000
+
+  - name: font-awesome
+    versions: all
+    category: top1000
+
+  - name: open
+    versions: all
+    category: top1000
+
+  - name: passport
+    versions: all
+    category: top1000
+
+  - name: @types/lodash
+    versions: all
+    category: top1000
+
+  - name: grunt
+    versions: all
+    category: top1000
+
+  - name: path-to-regexp
+    versions: all
+    category: top1000
+
+  - name: mustache
+    versions: all
+    category: top1000
+
+  - name: inherits
+    versions: all
+    category: top1000
+
+  - name: tmp
+    versions: all
+    category: top1000
+
+  - name: md5
+    versions: all
+    category: top1000
+
+  - name: dotenv-expand
+    versions: all
+    category: top1000
+
+  - name: crypto-js
+    versions: all
+    category: top1000
+
+  - name: request-promise-native
+    versions: all
+    category: top1000
+
+  - name: through
+    versions: all
+    category: top1000
+
+  - name: connect
+    versions: all
+    category: top1000
+
+  - name: raf
+    versions: all
+    category: top1000
+
+  - name: react-scripts
+    versions: all
+    category: top1000
+
+  - name: readable-stream
+    versions: all
+    category: top1000
+
+  - name: highlight.js
+    versions: all
+    category: top1000
+
+  - name: @babel/polyfill
+    versions: all
+    category: top1000
+
+  - name: progress
+    versions: all
+    category: top1000
+
+  - name: optimize-css-assets-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: iconv-lite
+    versions: all
+    category: top1000
+
+  - name: bunyan
+    versions: all
+    category: top1000
+
+  - name: gulp-uglify
+    versions: all
+    category: top1000
+
+  - name: koa-router
+    versions: all
+    category: top1000
+
+  - name: ncp
+    versions: all
+    category: top1000
+
+  - name: lodash.merge
+    versions: all
+    category: top1000
+
+  - name: lru-cache
+    versions: all
+    category: top1000
+
+  - name: moment-timezone
+    versions: all
+    category: top1000
+
+  - name: figlet
+    versions: all
+    category: top1000
+
+  - name: history
+    versions: all
+    category: top1000
+
+  - name: readline-sync
+    versions: all
+    category: top1000
+
+  - name: pluralize
+    versions: all
+    category: top1000
+
+  - name: url
+    versions: all
+    category: top1000
+
+  - name: log4js
+    versions: all
+    category: top1000
+
+  - name: cli-table
+    versions: all
+    category: top1000
+
+  - name: webpack-merge
+    versions: all
+    category: top1000
+
+  - name: archiver
+    versions: all
+    category: top1000
+
+  - name: babel-register
+    versions: all
+    category: top1000
+
+  - name: eslint-config-airbnb
+    versions: all
+    category: top1000
+
+  - name: clone
+    versions: all
+    category: top1000
+
+  - name: jsonfile
+    versions: all
+    category: top1000
+
+  - name: puppeteer
+    versions: all
+    category: top1000
+
+  - name: shortid
+    versions: all
+    category: top1000
+
+  - name: @babel/plugin-proposal-class-properties
+    versions: all
+    category: top1000
+
+  - name: querystring
+    versions: all
+    category: top1000
+
+  - name: serve-static
+    versions: all
+    category: top1000
+
+  - name: tslint
+    versions: all
+    category: top1000
+
+  - name: pug
+    versions: all
+    category: top1000
+
+  - name: config
+    versions: all
+    category: top1000
+
+  - name: source-map
+    versions: all
+    category: top1000
+
+  - name: antd
+    versions: all
+    category: top1000
+
+  - name: concat-stream
+    versions: all
+    category: top1000
+
+  - name: element-ui
+    versions: all
+    category: top1000
+
+  - name: lodash.get
+    versions: all
+    category: top1000
+
+  - name: @babel/preset-react
+    versions: all
+    category: top1000
+
+  - name: serve-favicon
+    versions: all
+    category: top1000
+
+  - name: stylus
+    versions: all
+    category: top1000
+
+  - name: date-fns
+    versions: all
+    category: top1000
+
+  - name: esprima
+    versions: all
+    category: top1000
+
+  - name: sequelize
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-object-rest-spread
+    versions: all
+    category: top1000
+
+  - name: bindings
+    versions: all
+    category: top1000
+
+  - name: events
+    versions: all
+    category: top1000
+
+  - name: graceful-fs
+    versions: all
+    category: top1000
+
+  - name: normalize.css
+    versions: all
+    category: top1000
+
+  - name: crypto
+    versions: all
+    category: top1000
+
+  - name: cross-env
+    versions: all
+    category: top1000
+
+  - name: mime-types
+    versions: all
+    category: top1000
+
+  - name: event-stream
+    versions: all
+    category: top1000
+
+  - name: hoist-non-react-statics
+    versions: all
+    category: top1000
+
+  - name: gulp-concat
+    versions: all
+    category: top1000
+
+  - name: terser-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: json-loader
+    versions: all
+    category: top1000
+
+  - name: warning
+    versions: all
+    category: top1000
+
+  - name: bignumber.js
+    versions: all
+    category: top1000
+
+  - name: eventemitter3
+    versions: all
+    category: top1000
+
+  - name: webpack-cli
+    versions: all
+    category: top1000
+
+  - name: strip-ansi
+    versions: all
+    category: top1000
+
+  - name: cli-color
+    versions: all
+    category: top1000
+
+  - name: form-data
+    versions: all
+    category: top1000
+
+  - name: web3
+    versions: all
+    category: top1000
+
+  - name: gulp-sourcemaps
+    versions: all
+    category: top1000
+
+  - name: webpack-dev-middleware
+    versions: all
+    category: top1000
+
+  - name: ip
+    versions: all
+    category: top1000
+
+  - name: camelcase
+    versions: all
+    category: top1000
+
+  - name: sw-precache-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: merge
+    versions: all
+    category: top1000
+
+  - name: http-proxy
+    versions: all
+    category: top1000
+
+  - name: react-transition-group
+    versions: all
+    category: top1000
+
+  - name: multer
+    versions: all
+    category: top1000
+
+  - name: deep-equal
+    versions: all
+    category: top1000
+
+  - name: browser-sync
+    versions: all
+    category: top1000
+
+  - name: babel
+    versions: all
+    category: top1000
+
+  - name: dateformat
+    versions: all
+    category: top1000
+
+  - name: postcss-preset-env
+    versions: all
+    category: top1000
+
+  - name: uglifyjs-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: @polymer/polymer
+    versions: all
+    category: top1000
+
+  - name: sinon
+    versions: all
+    category: top1000
+
+  - name: eslint-config-prettier
+    versions: all
+    category: top1000
+
+  - name: gulp-sass
+    versions: all
+    category: top1000
+
+  - name: identity-obj-proxy
+    versions: all
+    category: top1000
+
+  - name: ts-loader
+    versions: all
+    category: top1000
+
+  - name: react-hot-loader
+    versions: all
+    category: top1000
+
+  - name: sqlite3
+    versions: all
+    category: top1000
+
+  - name: popper.js
+    versions: all
+    category: top1000
+
+  - name: which
+    versions: all
+    category: top1000
+
+  - name: markdown-it
+    versions: all
+    category: top1000
+
+  - name: tar
+    versions: all
+    category: top1000
+
+  - name: vue-template-compiler
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-class-properties
+    versions: all
+    category: top1000
+
+  - name: js-beautify
+    versions: all
+    category: top1000
+
+  - name: log-symbols
+    versions: all
+    category: top1000
+
+  - name: webpack-hot-middleware
+    versions: all
+    category: top1000
+
+  - name: rollup
+    versions: all
+    category: top1000
+
+  - name: copy-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: nodemon
+    versions: all
+    category: top1000
+
+  - name: boom
+    versions: all
+    category: top1000
+
+  - name: xmldom
+    versions: all
+    category: top1000
+
+  - name: recompose
+    versions: all
+    category: top1000
+
+  - name: util
+    versions: all
+    category: top1000
+
+  - name: ini
+    versions: all
+    category: top1000
+
+  - name: pify
+    versions: all
+    category: top1000
+
+  - name: command-line-args
+    versions: all
+    category: top1000
+
+  - name: vinyl
+    versions: all
+    category: top1000
+
+  - name: mz
+    versions: all
+    category: top1000
+
+  - name: lodash.debounce
+    versions: all
+    category: top1000
+
+  - name: html-minifier
+    versions: all
+    category: top1000
+
+  - name: ts-node
+    versions: all
+    category: top1000
+
+  - name: nconf
+    versions: all
+    category: top1000
+
+  - name: recursive-readdir
+    versions: all
+    category: top1000
+
+  - name: vue-loader
+    versions: all
+    category: top1000
+
+  - name: @types/express
+    versions: all
+    category: top1000
+
+  - name: datafire
+    versions: all
+    category: top1000
+
+  - name: @types/react-dom
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-decorators-legacy
+    versions: all
+    category: top1000
+
+  - name: clean-css
+    versions: all
+    category: top1000
+
+  - name: hoek
+    versions: all
+    category: top1000
+
+  - name: cookie
+    versions: all
+    category: top1000
+
+  - name: @babel/plugin-transform-runtime
+    versions: all
+    category: top1000
+
+  - name: when
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-named-asset-import
+    versions: all
+    category: top1000
+
+  - name: postcss-safe-parser
+    versions: all
+    category: top1000
+
+  - name: bcrypt
+    versions: all
+    category: top1000
+
+  - name: @material-ui/core
+    versions: all
+    category: top1000
+
+  - name: @babel/plugin-syntax-dynamic-import
+    versions: all
+    category: top1000
+
+  - name: nunjucks
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-promise
+    versions: all
+    category: top1000
+
+  - name: react-native
+    versions: all
+    category: top1000
+
+  - name: lodash.isequal
+    versions: all
+    category: top1000
+
+  - name: workbox-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: acorn
+    versions: all
+    category: top1000
+
+  - name: amqplib
+    versions: all
+    category: top1000
+
+  - name: @svgr/webpack
+    versions: all
+    category: top1000
+
+  - name: color
+    versions: all
+    category: top1000
+
+  - name: ms
+    versions: all
+    category: top1000
+
+  - name: js-cookie
+    versions: all
+    category: top1000
+
+  - name: temp
+    versions: all
+    category: top1000
+
+  - name: simple-git
+    versions: all
+    category: top1000
+
+  - name: cssnano
+    versions: all
+    category: top1000
+
+  - name: reselect
+    versions: all
+    category: top1000
+
+  - name: yamljs
+    versions: all
+    category: top1000
+
+  - name: ioredis
+    versions: all
+    category: top1000
+
+  - name: koa-static
+    versions: all
+    category: top1000
+
+  - name: react-app-polyfill
+    versions: all
+    category: top1000
+
+  - name: react-select
+    versions: all
+    category: top1000
+
+  - name: escape-string-regexp
+    versions: all
+    category: top1000
+
+  - name: firebase
+    versions: all
+    category: top1000
+
+  - name: bn.js
+    versions: all
+    category: top1000
+
+  - name: escodegen
+    versions: all
+    category: top1000
+
+  - name: react-bootstrap
+    versions: all
+    category: top1000
+
+  - name: babelify
+    versions: all
+    category: top1000
+
+  - name: helmet
+    versions: all
+    category: top1000
+
+  - name: nopt
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-prettier
+    versions: all
+    category: top1000
+
+  - name: jest-resolve
+    versions: all
+    category: top1000
+
+  - name: knex
+    versions: all
+    category: top1000
+
+  - name: pnp-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: gulp-if
+    versions: all
+    category: top1000
+
+  - name: assert
+    versions: all
+    category: top1000
+
+  - name: global
+    versions: all
+    category: top1000
+
+  - name: npmlog
+    versions: all
+    category: top1000
+
+  - name: backbone
+    versions: all
+    category: top1000
+
+  - name: graphql-tag
+    versions: all
+    category: top1000
+
+  - name: raw-loader
+    versions: all
+    category: top1000
+
+  - name: run-sequence
+    versions: all
+    category: top1000
+
+  - name: lodash.clonedeep
+    versions: all
+    category: top1000
+
+  - name: @oclif/command
+    versions: all
+    category: top1000
+
+  - name: http-proxy-middleware
+    versions: all
+    category: top1000
+
+  - name: gulp-babel
+    versions: all
+    category: top1000
+
+  - name: @oclif/config
+    versions: all
+    category: top1000
+
+  - name: vinyl-fs
+    versions: all
+    category: top1000
+
+  - name: lodash.throttle
+    versions: all
+    category: top1000
+
+  - name: passport-local
+    versions: all
+    category: top1000
+
+  - name: eventemitter2
+    versions: all
+    category: top1000
+
+  - name: mqtt
+    versions: all
+    category: top1000
+
+  - name: unique-random-array
+    versions: all
+    category: top1000
+
+  - name: buffer
+    versions: all
+    category: top1000
+
+  - name: redux-saga
+    versions: all
+    category: top1000
+
+  - name: react-router-redux
+    versions: all
+    category: top1000
+
+  - name: jszip
+    versions: all
+    category: top1000
+
+  - name: koa-bodyparser
+    versions: all
+    category: top1000
+
+  - name: async-validator
+    versions: all
+    category: top1000
+
+  - name: babel-preset-stage-2
+    versions: all
+    category: top1000
+
+  - name: node-notifier
+    versions: all
+    category: top1000
+
+  - name: eslint-config-airbnb-base
+    versions: all
+    category: top1000
+
+  - name: material-ui
+    versions: all
+    category: top1000
+
+  - name: validate-npm-package-name
+    versions: all
+    category: top1000
+
+  - name: clean-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: hammerjs
+    versions: all
+    category: top1000
+
+  - name: redux-logger
+    versions: all
+    category: top1000
+
+  - name: htmlparser2
+    versions: all
+    category: top1000
+
+  - name: html-loader
+    versions: all
+    category: top1000
+
+  - name: filesize
+    versions: all
+    category: top1000
+
+  - name: gulp-plumber
+    versions: all
+    category: top1000
+
+  - name: consolidate
+    versions: all
+    category: top1000
+
+  - name: pkginfo
+    versions: all
+    category: top1000
+
+  - name: serialport
+    versions: all
+    category: top1000
+
+  - name: clear
+    versions: all
+    category: top1000
+
+  - name: should
+    versions: all
+    category: top1000
+
+  - name: json5
+    versions: all
+    category: top1000
+
+  - name: change-case
+    versions: all
+    category: top1000
+
+  - name: @babel/plugin-proposal-object-rest-spread
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-node
+    versions: all
+    category: top1000
+
+  - name: app-root-path
+    versions: all
+    category: top1000
+
+  - name: create-react-class
+    versions: all
+    category: top1000
+
+  - name: postcss-import
+    versions: all
+    category: top1000
+
+  - name: @angular/cdk
+    versions: all
+    category: top1000
+
+  - name: webpack-bundle-analyzer
+    versions: all
+    category: top1000
+
+  - name: JSONStream
+    versions: all
+    category: top1000
+
+  - name: pump
+    versions: all
+    category: top1000
+
+  - name: babylon
+    versions: all
+    category: top1000
+
+  - name: mobx
+    versions: all
+    category: top1000
+
+  - name: adm-zip
+    versions: all
+    category: top1000
+
+  - name: deep-extend
+    versions: all
+    category: top1000
+
+  - name: rc
+    versions: all
+    category: top1000
+
+  - name: http
+    versions: all
+    category: top1000
+
+  - name: @angular/material
+    versions: all
+    category: top1000
+
+  - name: eslint-config-standard
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-standard
+    versions: all
+    category: top1000
+
+  - name: once
+    versions: all
+    category: top1000
+
+  - name: numeral
+    versions: all
+    category: top1000
+
+  - name: @typescript-eslint/parser
+    versions: all
+    category: top1000
+
+  - name: prismjs
+    versions: all
+    category: top1000
+
+  - name: hapi
+    versions: all
+    category: top1000
+
+  - name: url-parse
+    versions: all
+    category: top1000
+
+  - name: @babel/cli
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-react-hooks
+    versions: all
+    category: top1000
+
+  - name: plugin-error
+    versions: all
+    category: top1000
+
+  - name: @typescript-eslint/eslint-plugin
+    versions: all
+    category: top1000
+
+  - name: require-dir
+    versions: all
+    category: top1000
+
+  - name: gulp-autoprefixer
+    versions: all
+    category: top1000
+
+  - name: url-join
+    versions: all
+    category: top1000
+
+  - name: istanbul
+    versions: all
+    category: top1000
+
+  - name: echarts
+    versions: all
+    category: top1000
+
+  - name: bower
+    versions: all
+    category: top1000
+
+  - name: resize-observer-polyfill
+    versions: all
+    category: top1000
+
+  - name: bcryptjs
+    versions: all
+    category: top1000
+
+  - name: lodash.assign
+    versions: all
+    category: top1000
+
+  - name: gm
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-add-module-exports
+    versions: all
+    category: top1000
+
+  - name: diff
+    versions: all
+    category: top1000
+
+  - name: argparse
+    versions: all
+    category: top1000
+
+  - name: react-helmet
+    versions: all
+    category: top1000
+
+  - name: stylelint
+    versions: all
+    category: top1000
+
+  - name: string
+    versions: all
+    category: top1000
+
+  - name: protobufjs
+    versions: all
+    category: top1000
+
+  - name: find-up
+    versions: all
+    category: top1000
+
+  - name: esm
+    versions: all
+    category: top1000
+
+  - name: sprintf-js
+    versions: all
+    category: top1000
+
+  - name: rollup-plugin-node-resolve
+    versions: all
+    category: top1000
+
+  - name: configstore
+    versions: all
+    category: top1000
+
+  - name: download
+    versions: all
+    category: top1000
+
+  - name: traverse
+    versions: all
+    category: top1000
+
+  - name: websocket
+    versions: all
+    category: top1000
+
+  - name: codemirror
+    versions: all
+    category: top1000
+
+  - name: bs58
+    versions: all
+    category: top1000
+
+  - name: googleapis
+    versions: all
+    category: top1000
+
+  - name: method-override
+    versions: all
+    category: top1000
+
+  - name: formidable
+    versions: all
+    category: top1000
+
+  - name: tape
+    versions: all
+    category: top1000
+
+  - name: karma
+    versions: all
+    category: top1000
+
+  - name: json-stringify-safe
+    versions: all
+    category: top1000
+
+  - name: elasticsearch
+    versions: all
+    category: top1000
+
+  - name: split
+    versions: all
+    category: top1000
+
+  - name: safe-buffer
+    versions: all
+    category: top1000
+
+  - name: rsvp
+    versions: all
+    category: top1000
+
+  - name: @oclif/plugin-help
+    versions: all
+    category: top1000
+
+  - name: github
+    versions: all
+    category: top1000
+
+  - name: xlsx
+    versions: all
+    category: top1000
+
+  - name: tinycolor2
+    versions: all
+    category: top1000
+
+  - name: lodash-es
+    versions: all
+    category: top1000
+
+  - name: @babel/plugin-proposal-decorators
+    versions: all
+    category: top1000
+
+  - name: connect-history-api-fallback
+    versions: all
+    category: top1000
+
+  - name: @material-ui/icons
+    versions: all
+    category: top1000
+
+  - name: jsonschema
+    versions: all
+    category: top1000
+
+  - name: portfinder
+    versions: all
+    category: top1000
+
+  - name: fbjs
+    versions: all
+    category: top1000
+
+  - name: boxen
+    versions: all
+    category: top1000
+
+  - name: css
+    versions: all
+    category: top1000
+
+  - name: elliptic
+    versions: all
+    category: top1000
+
+  - name: sharp
+    versions: all
+    category: top1000
+
+  - name: http-errors
+    versions: all
+    category: top1000
+
+  - name: co-prompt
+    versions: all
+    category: top1000
+
+  - name: walk
+    versions: all
+    category: top1000
+
+  - name: restify
+    versions: all
+    category: top1000
+
+  - name: three
+    versions: all
+    category: top1000
+
+  - name: metalsmith
+    versions: all
+    category: top1000
+
+  - name: json-stable-stringify
+    versions: all
+    category: top1000
+
+  - name: webpack-node-externals
+    versions: all
+    category: top1000
+
+  - name: requirejs
+    versions: all
+    category: top1000
+
+  - name: regenerator-runtime
+    versions: all
+    category: top1000
+
+  - name: xmlbuilder
+    versions: all
+    category: top1000
+
+  - name: unzip
+    versions: all
+    category: top1000
+
+  - name: path-exists
+    versions: all
+    category: top1000
+
+  - name: rollup-plugin-commonjs
+    versions: all
+    category: top1000
+
+  - name: throttle-debounce
+    versions: all
+    category: top1000
+
+  - name: user-home
+    versions: all
+    category: top1000
+
+  - name: cron
+    versions: all
+    category: top1000
+
+  - name: xmlhttprequest
+    versions: all
+    category: top1000
+
+  - name: faker
+    versions: all
+    category: top1000
+
+  - name: systemjs
+    versions: all
+    category: top1000
+
+  - name: inflection
+    versions: all
+    category: top1000
+
+  - name: canvas
+    versions: all
+    category: top1000
+
+  - name: get-stdin
+    versions: all
+    category: top1000
+
+  - name: babel-types
+    versions: all
+    category: top1000
+
+  - name: read-pkg-up
+    versions: all
+    category: top1000
+
+  - name: graphql-tools
+    versions: all
+    category: top1000
+
+  - name: @types/jest
+    versions: all
+    category: top1000
+
+  - name: escape-html
+    versions: all
+    category: top1000
+
+  - name: broccoli-merge-trees
+    versions: all
+    category: top1000
+
+  - name: ssh2
+    versions: all
+    category: top1000
+
+  - name: sax
+    versions: all
+    category: top1000
+
+  - name: child_process
+    versions: all
+    category: top1000
+
+  - name: leaflet
+    versions: all
+    category: top1000
+
+  - name: wrench
+    versions: all
+    category: top1000
+
+  - name: rx
+    versions: all
+    category: top1000
+
+  - name: ethereumjs-util
+    versions: all
+    category: top1000
+
+  - name: jimp
+    versions: all
+    category: top1000
+
+  - name: enzyme
+    versions: all
+    category: top1000
+
+  - name: prettyjson
+    versions: all
+    category: top1000
+
+  - name: image-size
+    versions: all
+    category: top1000
+
+  - name: bfj
+    versions: all
+    category: top1000
+
+  - name: micromatch
+    versions: all
+    category: top1000
+
+  - name: gulp-watch
+    versions: all
+    category: top1000
+
+  - name: redux-actions
+    versions: all
+    category: top1000
+
+  - name: lit-element
+    versions: all
+    category: top1000
+
+  - name: discord.js
+    versions: all
+    category: top1000
+
+  - name: gulp-less
+    versions: all
+    category: top1000
+
+  - name: jshint
+    versions: all
+    category: top1000
+
+  - name: vinyl-source-stream
+    versions: all
+    category: top1000
+
+  - name: send
+    versions: all
+    category: top1000
+
+  - name: mysql2
+    versions: all
+    category: top1000
+
+  - name: @types/jquery
+    versions: all
+    category: top1000
+
+  - name: user
+    versions: all
+    category: top1000
+
+  - name: slash
+    versions: all
+    category: top1000
+
+  - name: es6-shim
+    versions: all
+    category: top1000
+
+  - name: watch
+    versions: all
+    category: top1000
+
+  - name: debounce
+    versions: all
+    category: top1000
+
+  - name: d3-scale
+    versions: all
+    category: top1000
+
+  - name: babel-helper-vue-jsx-merge-props
+    versions: all
+    category: top1000
+
+  - name: file-saver
+    versions: all
+    category: top1000
+
+  - name: pull-stream
+    versions: all
+    category: top1000
+
+  - name: lodash.omit
+    versions: all
+    category: top1000
+
+  - name: koa-compose
+    versions: all
+    category: top1000
+
+  - name: chart.js
+    versions: all
+    category: top1000
+
+  - name: gulp-replace
+    versions: all
+    category: top1000
+
+  - name: shallowequal
+    versions: all
+    category: top1000
+
+  - name: cli-spinner
+    versions: all
+    category: top1000
+
+  - name: object-path
+    versions: all
+    category: top1000
+
+  - name: react-intl
+    versions: all
+    category: top1000
+
+  - name: mobx-react
+    versions: all
+    category: top1000
+
+  - name: webpack-sources
+    versions: all
+    category: top1000
+
+  - name: flat
+    versions: all
+    category: top1000
+
+  - name: methods
+    versions: all
+    category: top1000
+
+  - name: jasmine
+    versions: all
+    category: top1000
+
+  - name: jest-watch-typeahead
+    versions: all
+    category: top1000
+
+  - name: react-dnd
+    versions: all
+    category: top1000
+
+  - name: object-hash
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-babel
+    versions: all
+    category: top1000
+
+  - name: parse5
+    versions: all
+    category: top1000
+
+  - name: friendly-errors-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: gulp-template
+    versions: all
+    category: top1000
+
+  - name: broccoli-funnel
+    versions: all
+    category: top1000
+
+  - name: @emotion/core
+    versions: all
+    category: top1000
+
+  - name: lodash.pick
+    versions: all
+    category: top1000
+
+  - name: listr
+    versions: all
+    category: top1000
+
+  - name: text-table
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-es2015-modules-commonjs
+    versions: all
+    category: top1000
+
+  - name: lodash.set
+    versions: all
+    category: top1000
+
+  - name: watchify
+    versions: all
+    category: top1000
+
+  - name: estraverse
+    versions: all
+    category: top1000
+
+  - name: unist-util-visit
+    versions: all
+    category: top1000
+
+  - name: @fortawesome/fontawesome-svg-core
+    versions: all
+    category: top1000
+
+  - name: @angular/compiler-cli
+    versions: all
+    category: top1000
+
+  - name: strip-json-comments
+    versions: all
+    category: top1000
+
+  - name: randomstring
+    versions: all
+    category: top1000
+
+  - name: node-emoji
+    versions: all
+    category: top1000
+
+  - name: react-addons-css-transition-group
+    versions: all
+    category: top1000
+
+  - name: clui
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-import
+    versions: all
+    category: top1000
+
+  - name: tslint-react
+    versions: all
+    category: top1000
+
+  - name: errorhandler
+    versions: all
+    category: top1000
+
+  - name: blessed
+    versions: all
+    category: top1000
+
+  - name: electron
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-jest
+    versions: all
+    category: top1000
+
+  - name: bytes
+    versions: all
+    category: top1000
+
+  - name: deasync
+    versions: all
+    category: top1000
+
+  - name: vue-hot-reload-api
+    versions: all
+    category: top1000
+
+  - name: swig
+    versions: all
+    category: top1000
+
+  - name: jest-pnp-resolver
+    versions: all
+    category: top1000
+
+  - name: node-schedule
+    versions: all
+    category: top1000
+
+  - name: rollup-plugin-babel
+    versions: all
+    category: top1000
+
+  - name: figures
+    versions: all
+    category: top1000
+
+  - name: oauth
+    versions: all
+    category: top1000
+
+  - name: nedb
+    versions: all
+    category: top1000
+
+  - name: detect-port
+    versions: all
+    category: top1000
+
+  - name: liftoff
+    versions: all
+    category: top1000
+
+  - name: @types/fs-extra
+    versions: all
+    category: top1000
+
+  - name: get-port
+    versions: all
+    category: top1000
+
+  - name: stylelint-config-standard
+    versions: all
+    category: top1000
+
+  - name: gulp-imagemin
+    versions: all
+    category: top1000
+
+  - name: husky
+    versions: all
+    category: top1000
+
+  - name: @babel/register
+    versions: all
+    category: top1000
+
+  - name: gulp-install
+    versions: all
+    category: top1000
+
+  - name: gzip-size
+    versions: all
+    category: top1000
+
+  - name: node-gyp
+    versions: all
+    category: top1000
+
+  - name: node-forge
+    versions: all
+    category: top1000
+
+  - name: grunt-contrib-clean
+    versions: all
+    category: top1000
+
+  - name: pm2
+    versions: all
+    category: top1000
+
+  - name: plist
+    versions: all
+    category: top1000
+
+  - name: polished
+    versions: all
+    category: top1000
+
+  - name: @fortawesome/free-solid-svg-icons
+    versions: all
+    category: top1000
+
+  - name: ts-jest
+    versions: all
+    category: top1000
+
+  - name: react-test-renderer
+    versions: all
+    category: top1000
+
+  - name: grunt-contrib-watch
+    versions: all
+    category: top1000
+
+  - name: loglevel
+    versions: all
+    category: top1000
+
+  - name: on-finished
+    versions: all
+    category: top1000
+
+  - name: fs-promise
+    versions: all
+    category: top1000
+
+  - name: levelup
+    versions: all
+    category: top1000
+
+  - name: nomnom
+    versions: all
+    category: top1000
+
+  - name: @angular-devkit/core
+    versions: all
+    category: top1000
+
+  - name: react-dnd-html5-backend
+    versions: all
+    category: top1000
+
+  - name: react-motion
+    versions: all
+    category: top1000
+
+  - name: command-line-usage
+    versions: all
+    category: top1000
+
+  - name: readline
+    versions: all
+    category: top1000
+
+  - name: grunt-contrib-uglify
+    versions: all
+    category: top1000
+
+  - name: csv-parse
+    versions: all
+    category: top1000
+
+  - name: js-base64
+    versions: all
+    category: top1000
+
+  - name: level
+    versions: all
+    category: top1000
+
+  - name: dayjs
+    versions: all
+    category: top1000
+
+  - name: parseurl
+    versions: all
+    category: top1000
+
+  - name: babel-preset-stage-1
+    versions: all
+    category: top1000
+
+  - name: read
+    versions: all
+    category: top1000
+
+  - name: lodash.defaults
+    versions: all
+    category: top1000
+
+  - name: requireindex
+    versions: all
+    category: top1000
+
+  - name: tough-cookie
+    versions: all
+    category: top1000
+
+  - name: cli
+    versions: all
+    category: top1000
+
+  - name: emotion
+    versions: all
+    category: top1000
+
+  - name: map-stream
+    versions: all
+    category: top1000
+
+  - name: fancy-log
+    versions: all
+    category: top1000
+
+  - name: gulp-load-plugins
+    versions: all
+    category: top1000
+
+  - name: svgo
+    versions: all
+    category: top1000
+
+  - name: cross-fetch
+    versions: all
+    category: top1000
+
+  - name: is-plain-object
+    versions: all
+    category: top1000
+
+  - name: source-map-loader
+    versions: all
+    category: top1000
+
+  - name: @octokit/rest
+    versions: all
+    category: top1000
+
+  - name: multimatch
+    versions: all
+    category: top1000
+
+  - name: pretty-bytes
+    versions: all
+    category: top1000
+
+  - name: urijs
+    versions: all
+    category: top1000
+
+  - name: i18next
+    versions: all
+    category: top1000
+
+  - name: @babel/types
+    versions: all
+    category: top1000
+
+  - name: html-entities
+    versions: all
+    category: top1000
+
+  - name: cosmiconfig
+    versions: all
+    category: top1000
+
+  - name: pino
+    versions: all
+    category: top1000
+
+  - name: verror
+    versions: all
+    category: top1000
+
+  - name: gulp-notify
+    versions: all
+    category: top1000
+
+  - name: merge-stream
+    versions: all
+    category: top1000
+
+  - name: npm-run-all
+    versions: all
+    category: top1000
+
+  - name: stylus-loader
+    versions: all
+    category: top1000
+
+  - name: @babel/preset-typescript
+    versions: all
+    category: top1000
+
+  - name: grpc
+    versions: all
+    category: top1000
+
+  - name: he
+    versions: all
+    category: top1000
+
+  - name: supports-color
+    versions: all
+    category: top1000
+
+  - name: vue-style-loader
+    versions: all
+    category: top1000
+
+  - name: create-hash
+    versions: all
+    category: top1000
+
+  - name: touch
+    versions: all
+    category: top1000
+
+  - name: csv
+    versions: all
+    category: top1000
+
+  - name: tslint-config-prettier
+    versions: all
+    category: top1000
+
+  - name: lodash.camelcase
+    versions: all
+    category: top1000
+
+  - name: log-update
+    versions: all
+    category: top1000
+
+  - name: lodash.isplainobject
+    versions: all
+    category: top1000
+
+  - name: apollo-client
+    versions: all
+    category: top1000
+
+  - name: gulp-conflict
+    versions: all
+    category: top1000
+
+  - name: @types/cordova
+    versions: all
+    category: top1000
+
+  - name: mathjs
+    versions: all
+    category: top1000
+
+  - name: inversify
+    versions: all
+    category: top1000
+
+  - name: react-dropzone
+    versions: all
+    category: top1000
+
+  - name: yargs-parser
+    versions: all
+    category: top1000
+
+  - name: babel-traverse
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-syntax-dynamic-import
+    versions: all
+    category: top1000
+
+  - name: raw-body
+    versions: all
+    category: top1000
+
+  - name: @babel/runtime-corejs2
+    versions: all
+    category: top1000
+
+  - name: sync-request
+    versions: all
+    category: top1000
+
+  - name: @types/jasmine
+    versions: all
+    category: top1000
+
+  - name: valid-url
+    versions: all
+    category: top1000
+
+  - name: react-tap-event-plugin
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-react-remove-prop-types
+    versions: all
+    category: top1000
+
+  - name: draft-js
+    versions: all
+    category: top1000
+
+  - name: cuid
+    versions: all
+    category: top1000
+
+  - name: slug
+    versions: all
+    category: top1000
+
+  - name: bcrypt-nodejs
+    versions: all
+    category: top1000
+
+  - name: @babel/parser
+    versions: all
+    category: top1000
+
+  - name: jwt-decode
+    versions: all
+    category: top1000
+
+  - name: postcss-cssnext
+    versions: all
+    category: top1000
+
+  - name: react-icons
+    versions: all
+    category: top1000
+
+  - name: install
+    versions: all
+    category: top1000
+
+  - name: basic-auth
+    versions: all
+    category: top1000
+
+  - name: memory-fs
+    versions: all
+    category: top1000
+
+  - name: d3-selection
+    versions: all
+    category: top1000
+
+  - name: @angular-devkit/schematics
+    versions: all
+    category: top1000
+
+  - name: es6-promisify
+    versions: all
+    category: top1000
+
+  - name: react-modal
+    versions: all
+    category: top1000
+
+  - name: redux-form
+    versions: all
+    category: top1000
+
+  - name: lodash.uniq
+    versions: all
+    category: top1000
+
+  - name: gulp-postcss
+    versions: all
+    category: top1000
+
+  - name: karma-chrome-launcher
+    versions: all
+    category: top1000
+
+  - name: fast-glob
+    versions: all
+    category: top1000
+
+  - name: file-type
+    versions: all
+    category: top1000
+
+  - name: child-process-promise
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-react-jsx
+    versions: all
+    category: top1000
+
+  - name: phantomjs-prebuilt
+    versions: all
+    category: top1000
+
+  - name: @angular/platform-server
+    versions: all
+    category: top1000
+
+  - name: brfs
+    versions: all
+    category: top1000
+
+  - name: tar-fs
+    versions: all
+    category: top1000
+
+  - name: clipboard
+    versions: all
+    category: top1000
+
+  - name: nyc
+    versions: all
+    category: top1000
+
+  - name: phantomjs
+    versions: all
+    category: top1000
+
+  - name: vinyl-buffer
+    versions: all
+    category: top1000
+
+  - name: clipboardy
+    versions: all
+    category: top1000
+
+  - name: lodash.isfunction
+    versions: all
+    category: top1000
+
+  - name: btoa
+    versions: all
+    category: top1000
+
+  - name: rxjs-compat
+    versions: all
+    category: top1000
+
+  - name: fork-ts-checker-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: @types/request
+    versions: all
+    category: top1000
+
+  - name: recast
+    versions: all
+    category: top1000
+
+  - name: d3-array
+    versions: all
+    category: top1000
+
+  - name: gulp-jshint
+    versions: all
+    category: top1000
+
+  - name: base-64
+    versions: all
+    category: top1000
+
+  - name: make-dir
+    versions: all
+    category: top1000
+
+  - name: https
+    versions: all
+    category: top1000
+
+  - name: sanitize-filename
+    versions: all
+    category: top1000
+
+  - name: bip39
+    versions: all
+    category: top1000
+
+  - name: vue-class-component
+    versions: all
+    category: top1000
+
+  - name: needle
+    versions: all
+    category: top1000
+
+  - name: keycode
+    versions: all
+    category: top1000
+
+  - name: grunt-contrib-copy
+    versions: all
+    category: top1000
+
+  - name: selenium-webdriver
+    versions: all
+    category: top1000
+
+  - name: opener
+    versions: all
+    category: top1000
+
+  - name: common-tags
+    versions: all
+    category: top1000
+
+  - name: is-wsl
+    versions: all
+    category: top1000
+
+  - name: koa-body
+    versions: all
+    category: top1000
+
+  - name: lodash.isstring
+    versions: all
+    category: top1000
+
+  - name: lodash.template
+    versions: all
+    category: top1000
+
+  - name: nodegit
+    versions: all
+    category: top1000
+
+  - name: command-exists
+    versions: all
+    category: top1000
+
+  - name: fstream
+    versions: all
+    category: top1000
+
+  - name: node-cache
+    versions: all
+    category: top1000
+
+  - name: node-watch
+    versions: all
+    category: top1000
+
+  - name: convert-source-map
+    versions: all
+    category: top1000
+
+  - name: @types/uuid
+    versions: all
+    category: top1000
+
+  - name: imagemin
+    versions: all
+    category: top1000
+
+  - name: gulp-filter
+    versions: all
+    category: top1000
+
+  - name: vue-property-decorator
+    versions: all
+    category: top1000
+
+  - name: gaze
+    versions: all
+    category: top1000
+
+  - name: supertest
+    versions: all
+    category: top1000
+
+  - name: stack-trace
+    versions: all
+    category: top1000
+
+  - name: gulp-clean-css
+    versions: all
+    category: top1000
+
+  - name: chance
+    versions: all
+    category: top1000
+
+  - name: gulp-typescript
+    versions: all
+    category: top1000
+
+  - name: lowdb
+    versions: all
+    category: top1000
+
+  - name: generic-pool
+    versions: all
+    category: top1000
+
+  - name: assert-plus
+    versions: all
+    category: top1000
+
+  - name: eslint-plugin-vue
+    versions: all
+    category: top1000
+
+  - name: gulp-minify-css
+    versions: all
+    category: top1000
+
+  - name: is-url
+    versions: all
+    category: top1000
+
+  - name: urllib
+    versions: all
+    category: top1000
+
+  - name: babel-generator
+    versions: all
+    category: top1000
+
+  - name: immer
+    versions: all
+    category: top1000
+
+  - name: sha1
+    versions: all
+    category: top1000
+
+  - name: grunt-contrib-jshint
+    versions: all
+    category: top1000
+
+  - name: mockjs
+    versions: all
+    category: top1000
+
+  - name: node.extend
+    versions: all
+    category: top1000
+
+  - name: connect-redis
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-module-resolver
+    versions: all
+    category: top1000
+
+  - name: prompts
+    versions: all
+    category: top1000
+
+  - name: memoize-one
+    versions: all
+    category: top1000
+
+  - name: shell-quote
+    versions: all
+    category: top1000
+
+  - name: hyperquest
+    versions: all
+    category: top1000
+
+  - name: https-proxy-agent
+    versions: all
+    category: top1000
+
+  - name: long
+    versions: all
+    category: top1000
+
+  - name: chai-as-promised
+    versions: all
+    category: top1000
+
+  - name: secp256k1
+    versions: all
+    category: top1000
+
+  - name: http-server
+    versions: all
+    category: top1000
+
+  - name: utf8
+    versions: all
+    category: top1000
+
+  - name: type-is
+    versions: all
+    category: top1000
+
+  - name: vorpal
+    versions: all
+    category: top1000
+
+  - name: rollup-pluginutils
+    versions: all
+    category: top1000
+
+  - name: finalhandler
+    versions: all
+    category: top1000
+
+  - name: tweetnacl
+    versions: all
+    category: top1000
+
+  - name: apollo-link
+    versions: all
+    category: top1000
+
+  - name: coveralls
+    versions: all
+    category: top1000
+
+  - name: d3-shape
+    versions: all
+    category: top1000
+
+  - name: postcss-normalize
+    versions: all
+    category: top1000
+
+  - name: showdown
+    versions: all
+    category: top1000
+
+  - name: promise-polyfill
+    versions: all
+    category: top1000
+
+  - name: node-pre-gyp
+    versions: all
+    category: top1000
+
+  - name: path-is-absolute
+    versions: all
+    category: top1000
+
+  - name: @fortawesome/react-fontawesome
+    versions: all
+    category: top1000
+
+  - name: preact
+    versions: all
+    category: top1000
+
+  - name: crc
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-async-to-generator
+    versions: all
+    category: top1000
+
+  - name: osenv
+    versions: all
+    category: top1000
+
+  - name: hiredis
+    versions: all
+    category: top1000
+
+  - name: lodash.isempty
+    versions: all
+    category: top1000
+
+  - name: @babel/traverse
+    versions: all
+    category: top1000
+
+  - name: serve-index
+    versions: all
+    category: top1000
+
+  - name: lodash.map
+    versions: all
+    category: top1000
+
+  - name: highland
+    versions: all
+    category: top1000
+
+  - name: localforage
+    versions: all
+    category: top1000
+
+  - name: winston-daily-rotate-file
+    versions: all
+    category: top1000
+
+  - name: deep-diff
+    versions: all
+    category: top1000
+
+  - name: passport-oauth
+    versions: all
+    category: top1000
+
+  - name: passport-strategy
+    versions: all
+    category: top1000
+
+  - name: iview
+    versions: all
+    category: top1000
+
+  - name: dom-helpers
+    versions: all
+    category: top1000
+
+  - name: tildify
+    versions: all
+    category: top1000
+
+  - name: ethereumjs-tx
+    versions: all
+    category: top1000
+
+  - name: babel-template
+    versions: all
+    category: top1000
+
+  - name: leveldown
+    versions: all
+    category: top1000
+
+  - name: gulp-eslint
+    versions: all
+    category: top1000
+
+  - name: rc-util
+    versions: all
+    category: top1000
+
+  - name: depd
+    versions: all
+    category: top1000
+
+  - name: content-type
+    versions: all
+    category: top1000
+
+  - name: nanoid
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-syntax-jsx
+    versions: all
+    category: top1000
+
+  - name: bl
+    versions: all
+    category: top1000
+
+  - name: read-pkg
+    versions: all
+    category: top1000
+
+  - name: markdown
+    versions: all
+    category: top1000
+
+  - name: jest-environment-jsdom-fourteen
+    versions: all
+    category: top1000
+
+  - name: react-error-overlay
+    versions: all
+    category: top1000
+
+  - name: serialize-javascript
+    versions: all
+    category: top1000
+
+  - name: nprogress
+    versions: all
+    category: top1000
+
+  - name: accepts
+    versions: all
+    category: top1000
+
+  - name: bizcharts
+    versions: all
+    category: top1000
+
+  - name: require-all
+    versions: all
+    category: top1000
+
+  - name: base64-js
+    versions: all
+    category: top1000
+
+  - name: component-emitter
+    versions: all
+    category: top1000
+
+  - name: connect-flash
+    versions: all
+    category: top1000
+
+  - name: koa-logger
+    versions: all
+    category: top1000
+
+  - name: react-color
+    versions: all
+    category: top1000
+
+  - name: findup-sync
+    versions: all
+    category: top1000
+
+  - name: passport-oauth2
+    versions: all
+    category: top1000
+
+  - name: dockerode
+    versions: all
+    category: top1000
+
+  - name: enzyme-adapter-react-16
+    versions: all
+    category: top1000
+
+  - name: etag
+    versions: all
+    category: top1000
+
+  - name: immutability-helper
+    versions: all
+    category: top1000
+
+  - name: grunt-cli
+    versions: all
+    category: top1000
+
+  - name: front-matter
+    versions: all
+    category: top1000
+
+  - name: mssql
+    versions: all
+    category: top1000
+
+  - name: react-native-vector-icons
+    versions: all
+    category: top1000
+
+  - name: react-virtualized
+    versions: all
+    category: top1000
+
+  - name: fork-ts-checker-webpack-plugin-alt
+    versions: all
+    category: top1000
+
+  - name: slugify
+    versions: all
+    category: top1000
+
+  - name: node-dir
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-transform-regenerator
+    versions: all
+    category: top1000
+
+  - name: keypress
+    versions: all
+    category: top1000
+
+  - name: @types/bluebird
+    versions: all
+    category: top1000
+
+  - name: lodash.foreach
+    versions: all
+    category: top1000
+
+  - name: grunt-contrib-concat
+    versions: all
+    category: top1000
+
+  - name: split2
+    versions: all
+    category: top1000
+
+  - name: extend-shallow
+    versions: all
+    category: top1000
+
+  - name: @phosphor/widgets
+    versions: all
+    category: top1000
+
+  - name: xregexp
+    versions: all
+    category: top1000
+
+  - name: awesome-typescript-loader
+    versions: all
+    category: top1000
+
+  - name: hash-sum
+    versions: all
+    category: top1000
+
+  - name: apollo-link-http
+    versions: all
+    category: top1000
+
+  - name: babel-preset-stage-3
+    versions: all
+    category: top1000
+
+  - name: restler
+    versions: all
+    category: top1000
+
+  - name: lodash.flatten
+    versions: all
+    category: top1000
+
+  - name: react-apollo
+    versions: all
+    category: top1000
+
+  - name: intl
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-dynamic-import-node
+    versions: all
+    category: top1000
+
+  - name: uglify-es
+    versions: all
+    category: top1000
+
+  - name: react-lifecycles-compat
+    versions: all
+    category: top1000
+
+  - name: lint-staged
+    versions: all
+    category: top1000
+
+  - name: @babel/plugin-proposal-export-default-from
+    versions: all
+    category: top1000
+
+  - name: normalize-wheel
+    versions: all
+    category: top1000
+
+  - name: is-promise
+    versions: all
+    category: top1000
+
+  - name: pako
+    versions: all
+    category: top1000
+
+  - name: pngjs
+    versions: all
+    category: top1000
+
+  - name: utils-merge
+    versions: all
+    category: top1000
+
+  - name: gray-matter
+    versions: all
+    category: top1000
+
+  - name: postcss-nested
+    versions: all
+    category: top1000
+
+  - name: pretty-error
+    versions: all
+    category: top1000
+
+  - name: rc-slider
+    versions: all
+    category: top1000
+
+  - name: node-static
+    versions: all
+    category: top1000
+
+  - name: decompress
+    versions: all
+    category: top1000
+
+  - name: gh-pages
+    versions: all
+    category: top1000
+
+  - name: cli-table2
+    versions: all
+    category: top1000
+
+  - name: os
+    versions: all
+    category: top1000
+
+  - name: reactstrap
+    versions: all
+    category: top1000
+
+  - name: sanitize-html
+    versions: all
+    category: top1000
+
+  - name: extract-zip
+    versions: all
+    category: top1000
+
+  - name: gulp-shell
+    versions: all
+    category: top1000
+
+  - name: vue-i18n
+    versions: all
+    category: top1000
+
+  - name: @types/mocha
+    versions: all
+    category: top1000
+
+  - name: http-status-codes
+    versions: all
+    category: top1000
+
+  - name: hogan.js
+    versions: all
+    category: top1000
+
+  - name: quill
+    versions: all
+    category: top1000
+
+  - name: soap
+    versions: all
+    category: top1000
+
+  - name: randombytes
+    versions: all
+    category: top1000
+
+  - name: decamelize
+    versions: all
+    category: top1000
+
+  - name: bson
+    versions: all
+    category: top1000
+
+  - name: imagemin-pngquant
+    versions: all
+    category: top1000
+
+  - name: arrify
+    versions: all
+    category: top1000
+
+  - name: bytebuffer
+    versions: all
+    category: top1000
+
+  - name: xml2json
+    versions: all
+    category: top1000
+
+  - name: lodash.isobject
+    versions: all
+    category: top1000
+
+  - name: columnify
+    versions: all
+    category: top1000
+
+  - name: fluent-ffmpeg
+    versions: all
+    category: top1000
+
+  - name: xml-js
+    versions: all
+    category: top1000
+
+  - name: sockjs-client
+    versions: all
+    category: top1000
+
+  - name: @emotion/styled
+    versions: all
+    category: top1000
+
+  - name: resolve-from
+    versions: all
+    category: top1000
+
+  - name: es6-error
+    versions: all
+    category: top1000
+
+  - name: react-slick
+    versions: all
+    category: top1000
+
+  - name: typeorm
+    versions: all
+    category: top1000
+
+  - name: sprintf
+    versions: all
+    category: top1000
+
+  - name: apollo-cache-inmemory
+    versions: all
+    category: top1000
+
+  - name: babel-plugin-lodash
+    versions: all
+    category: top1000
+
+  - name: hexlet-pairs
+    versions: all
+    category: top1000
+
+  - name: pretty-ms
+    versions: all
+    category: top1000
+
+  - name: pouchdb
+    versions: all
+    category: top1000
+
+  - name: md5-file
+    versions: all
+    category: top1000
+
+  - name: react-markdown
+    versions: all
+    category: top1000
+
+  - name: is
+    versions: all
+    category: top1000
+
+  - name: yeoman-environment
+    versions: all
+    category: top1000
+
+  - name: progress-bar-webpack-plugin
+    versions: all
+    category: top1000
+
+  - name: left-pad
+    versions: all
+    category: top1000
+
+  - name: stylelint-order
+    versions: all
+    category: top1000
+
+  - name: follow-redirects
+    versions: all
+    category: top1000
+
+  - name: stylelint-scss
+    versions: all
+    category: top1000
+
+  - name: koa-mount
+    versions: all
+    category: top1000
+
+  - name: busboy
+    versions: all
+    category: top1000
+
+  - name: sinon-chai
+    versions: all
+    category: top1000
+
+  - name: jasmine-core
+    versions: all
+    category: top1000
+
+  - name: loose-envify
+    versions: all
+    category: top1000
+
+  - name: process
+    versions: all
+    category: top1000
+
+  - name: envify
+    versions: all
+    category: top1000
+
+  - name: bufferutil
+    versions: all
+    category: top1000
+
+  - name: normalize-url
+    versions: all
+    category: top1000
+
+  - name: angular-animate
+    versions: all
+    category: top1000
+
+  - name: tv4
+    versions: all
+    category: top1000
+
+  - name: karma-mocha
+    versions: all
+    category: top1000
+
+  - name: karma-phantomjs-launcher
+    versions: all
+    category: top1000
+
+  - name: ts-pnp
+    versions: all
+    category: top1000
+
+  - name: atob
+    versions: all
+    category: top1000
+
+  - name: connect-mongo
+    versions: all
+    category: top1000
+
+  - name: @jupyterlab/application
+    versions: all
+    category: top1000
+
+  - name: @babel/plugin-proposal-export-namespace-from
+    versions: all
+    category: top1000
+
+  - name: http-status
+    versions: all
+    category: top1000
+
+  - name: bulma
+    versions: all
+    category: top1000
+
+  - name: cli-ux
+    versions: all
+    category: top1000
+
+  - name: iniparser
+    versions: all
+    category: top1000
+
+  - name: nock
+    versions: all
+    category: top1000
+
+  - name: object.assign
+    versions: all
+    category: top1000
+
+  - name: flux
+    versions: all
+    category: top1000
+
+  - name: semantic-ui-react
+    versions: all
+    category: top1000
+
+  - name: fastclick
+    versions: all
+    category: top1000
+
+  - name: karma-jasmine
+    versions: all
+    category: top1000
+
+  - name: fuse.js
+    versions: all
+    category: top1000
+
+  - name: inert
+    versions: all
+    category: top1000
+
+  - name: jwt-simple
+    versions: all
+    category: top1000
+
+  - name: isobject
+    versions: all
+    category: top1000
+
+  - name: jsdoc
+    versions: all
+    category: top1000
+
+  - name: element-resize-detector
+    versions: all
+    category: top1000
+
+  - name: react-datepicker
+    versions: all
+    category: top1000
+
+  - name: standard
+    versions: all
+    category: top1000
+
+  - name: react-onclickoutside
+    versions: all
+    category: top1000
+
+  - name: react-addons-shallow-compare
+    versions: all
+    category: top1000
+
+  - name: dot
+    versions: all
+    category: top1000
+
+  - name: browserslist
+    versions: all
+    category: top1000
+
+  - name: firebase-admin
+    versions: all
+    category: top1000
+
+  - name: nib
+    versions: all
+    category: top1000
+
+  - name: fuzzy
+    versions: all
+    category: top1000
+
+  - name: word-wrap
+    versions: all
+    category: top1000
+
+  - name: ansi-colors
+    versions: all
+    category: top1000
+
+  - name: tracer
+    versions: all
+    category: top1000
+
+  - name: yaml
+    versions: all
+    category: top1000
+
+  - name: ansi-escapes
+    versions: all
+    category: top1000
+
+  - name: jquery-ui
+    versions: all
+    category: top1000
+
+  - name: raven
+    versions: all
+    category: top1000
+
+  - name: i
+    versions: all
+    category: top1000
+
+  - name: xhr
+    versions: all
+    category: top1000
+
+  - name: deep-assign
+    versions: all
+    category: top1000
+
+  - name: inquirer-autocomplete-prompt
+    versions: all
+    category: top1000
+
+  - name: xpath
+    versions: all
+    category: top1000
+
+  - name: fresh
+    versions: all
+    category: top1000
+

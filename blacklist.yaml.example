@@ -1,0 +1,40 @@
+# Blacklist Configuration
+# Add malicious file hashes here to prevent them from being synced
+
+entries:
+  # Bun malware - November 2024
+  - sha1: d60ec97eea19fffb4809bc35b91033b52490ca11
+    file_name: bun_environment.js
+    reason: "Malware detected in bun_environment.js - compromised package"
+    severity: critical
+    source: security-team
+    date_added: 2024-11-25
+    cve: CVE-2024-XXXXX  # Optional
+
+  - sha1: 3d7570d14d34b0ba137d502f042b27b0f37a59fa
+    file_name: bun_environment.js
+    reason: "Malware detected in bun_environment.js - compromised package variant"
+    severity: critical
+    source: security-team
+    date_added: 2024-11-25
+
+  - sha1: d1829b4708126dcc7bea7437c04d1f10eacd4a16
+    file_name: setup_bun.js
+    reason: "Malware detected in setup_bun.js - compromised package"
+    severity: critical
+    source: security-team
+    date_added: 2024-11-25
+
+  # Example SHA256 entry
+  # - sha256: abc123def456...
+  #   reason: "Known cryptocurrency miner"
+  #   severity: high
+  #   source: manual
+  #   date_added: 2024-11-20
+
+  # You can have both SHA1 and SHA256
+  # - sha1: abc123...
+  #   sha256: def456...
+  #   reason: "Ransomware payload"
+  #   severity: critical
+  #   source: threat-intel

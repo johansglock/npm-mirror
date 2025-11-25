@@ -1,0 +1,25 @@
+# NPM Mirror Package Configuration
+# Test configuration with a few packages
+
+global:
+  min_age_days: 0  # For testing, set to 0
+  registry: https://registry.npmjs.org
+  concurrency: 3
+
+packages:
+  # Small framework packages for testing
+  - name: express
+    versions:
+      - "4.18.2"
+      - "4.17.1"
+    category: frameworks
+
+  - name: lodash
+    versions:
+      - "4.17.21"
+    category: utilities
+
+  - name: axios
+    versions:
+      - "1.6.0"
+    category: utilities

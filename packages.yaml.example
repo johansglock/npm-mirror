@@ -1,0 +1,73 @@
+# NPM Mirror Package Configuration
+# This file defines which packages to sync to your mirror
+
+# Global settings (defaults for all packages)
+global:
+  min_age_days: 30          # Only sync packages at least 30 days old
+  registry: https://registry.npmjs.org
+  concurrency: 5            # Number of packages to sync in parallel
+
+# Package list
+packages:
+  # Framework packages
+  - name: express
+    versions:
+      - "4.18.2"
+      - "4.17.1"
+    # Override global min_age_days for this package
+    min_age_days: 60
+    category: frameworks
+
+  - name: react
+    versions:
+      - "18.2.0"
+      - "17.0.2"
+    category: frameworks
+
+  - name: vue
+    versions: all           # Sync all versions (that meet age requirements)
+    category: frameworks
+
+  # Utility libraries
+  - name: lodash
+    versions:
+      - "4.17.21"
+    category: utilities
+
+  - name: axios
+    versions:
+      - "1.6.0"
+      - "1.5.0"
+    category: utilities
+
+  # Build tools
+  - name: webpack
+    versions:
+      - "5.89.0"
+    category: build-tools
+    min_age_days: 90        # Extra cautious with build tools
+
+  - name: vite
+    versions:
+      - "5.0.0"
+    category: build-tools
+
+  # TypeScript ecosystem
+  - name: typescript
+    versions:
+      - "5.3.3"
+      - "5.2.2"
+    category: typescript
+
+  - name: "@types/node"
+    versions:
+      - "20.10.0"
+    category: typescript
+
+  - name: "@types/react"
+    versions:
+      - "18.2.45"
+    category: typescript
+
+# Categories allow you to sync by group
+# Example: npm-sync sync-config --category frameworks
